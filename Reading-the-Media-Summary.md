@@ -1,4 +1,3 @@
-# Reading the Media Summary
 <p align="center"><img alt="14 Media_Summary_light_v3" src="https://github.com/user-attachments/assets/43edb3db-c0d1-491e-a69c-4d8b54a4913f" /></p>
 
 The **Media Summary** tab converts your inputs into planning estimates.
