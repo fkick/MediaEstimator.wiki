@@ -1,5 +1,3 @@
-# Printing and PDF Export
-
 MediaEstimator can print or save summaries as PDF files.
 
 Printing and PDF export require Pro access.
