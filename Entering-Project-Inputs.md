@@ -3,6 +3,7 @@
 The **Inputs** tab contains the assumptions used to calculate the estimate.
 
 ## Project Information
+<p align="center"><img alt="4  Inputs_ProjInfo_Dark" src="https://github.com/user-attachments/assets/0cfeee98-a0ae-4082-8aec-ea1d800cd656" /></p>
 
 Use this section to define the production schedule.
 
@@ -44,6 +45,8 @@ The total number of shoot days for the project, season, series, or film.
 The number of production days in each weekly or episode period. Shoot day type counts should add up to this number.
 
 ## Shoot Day Types
+<p align="center"><img alt="5  Inputs_DayTypes_Dark" src="https://github.com/user-attachments/assets/2103280e-27b3-43fe-8ede-0a88a71cd10a" /></p>
+
 
 Shoot day types let you model different production days separately. For example, a reality day may use more cameras than an interview day.
 
@@ -57,6 +60,7 @@ Use **Add Day Type** to add more. Use the remove button to delete a day type. At
 If a day type is deleted, camera and audio rows assigned to that day type are also removed.
 
 ## Production Media Shuttle
+<p align="center"><img alt="6  Inputs_ProdMedia_Dark" src="https://github.com/user-attachments/assets/0bc4fc51-c98f-4029-91a9-ea188c86206b" /></p>
 
 This section estimates the shuttle media needed to transport or hold production media.
 
@@ -86,9 +90,9 @@ The capacity of one shuttle. Enter the value and choose GB or TB.
 
 Choose the number of media copies:
 
-- **Single** - one master footage copy
-- **Dual** - two copies, one master and one secondary footage copy
-- **Triple** - three copies, one master and two secondary footage copies
+- **Single** - one primary footage copy
+- **Dual** - two copies, one primary and one secondary footage copy
+- **Triple** - three copies, one primary and two secondary footage copies
 
 Copy count affects total media volume and minimum shuttle count.
 
@@ -105,6 +109,7 @@ Enable this when shuttles can return to production and be reused after a set hol
 Set the **Reuse Window** to the number of days production should hold a shuttle before it can be reused.
 
 ## Camera & Audio Sources
+<p align="center"><img alt="7  Inputs_Cam_Audio_Dark" src="https://github.com/user-attachments/assets/1a100bdb-bf8a-48ec-8cec-40dd4b2b5d6b" /></p>
 
 This section defines what is recorded on each shoot day type.
 
@@ -117,6 +122,8 @@ Camera rows and audio rows can be sorted by fields such as camera/device, label,
 Choose **Manual** to keep the current row order.
 
 ### Add a Camera Row
+
+<p align="center"><img width="800" alt="8  Add_Camera_Row_Dar" src="https://github.com/user-attachments/assets/913995f7-c54d-4646-b0ca-ce73cb0281fa" /></p>
 
 1. Click **Add Camera Row**.
 2. Set **Number of Cameras**.
@@ -140,6 +147,8 @@ Click an existing camera row to open it. Make changes, then click **Save**.
 You can also duplicate or delete rows using the row actions.
 
 ### Add an Audio Row
+<p align="center"><img width="800" alt="9  Add_Audio_Row_Dark" src="https://github.com/user-attachments/assets/ed11d0e7-2960-44fc-9ff9-4961acb5bcfe" /></p>
+
 
 1. Click **Add Audio Row**.
 2. Set **Audio Tracks**.
@@ -148,7 +157,7 @@ You can also duplicate or delete rows using the row actions.
 5. Choose an **Audio Card**.
 6. Click **Add**.
 
-Audio rows use PCM 48k/24-bit BWF-style estimates.
+Audio rows use PCM 48k/24-bit BWF-style estimates. This will be expanded in a future update.
 
 ### Media Card Reuse
 
@@ -157,6 +166,8 @@ Enable **Allow Media Card Reuse** when production can reuse cards after a hold p
 Set the reuse window in days. When disabled, MediaEstimator assumes media cards are held for the full length of production.
 
 ## Analysis Options
+<p align="center"><img alt="13  Inputs_Analysis" src="https://github.com/user-attachments/assets/ec661dea-ad8a-4925-8716-32661f10ed63" /></p>
+
 
 ### Offline Proxy Codec
 
@@ -164,12 +175,12 @@ Choose the proxy codec used to estimate Avid NEXIS/Offline proxy storage.
 
 Available proxy codecs include:
 
-- **DNxHR LB** - a highly efficient, lossy mezzanine video codec from Avid, optimized for offline editing, generating small file sizes, and delivering smooth, real-time playback performance even when scrubbing through complex high-resolution timelines
-- **DNxHR SQ** - a lossy, 8-bit 4:2:2 intermediate codec from Avid, designed for editing high-resolution video (2K, UHD, and 4K). It acts as a visually lossless mezzanine format, balancing high-fidelity image retention with more manageable data rates and storage requirements compared to uncompressed video
-- **DNxHD 36** - a highly compressed, 8-bit, low-bandwidth video codec from Avid, used for offline HD editing. Designed specifically for progressive film frame rates (like 1080p23.98 and 24p), it yields exceptionally small file sizes while maintaining excellent playback performance
-- **ProRes LT** - a highly compressed, professional 10-bit 4:2:2 video codec from Apple. It requires about 70% of the data rate and yields 30% smaller file sizes than standard ProRes 422. It is the ideal format for workflows where storage space and data transfer speeds are limited, while maintaining visually lossless quality 
-- **ProRes Proxy** - a highly compressed, low-data-rate video codec from Apple designed exclusively for offline editing. By drastically reducing file sizes and decoding processing power, it allows for smooth, multi-stream timeline playback on older or less powerful computers, or when handling massive 4K/8K files 
-- **H.264** - a highly compressed, smaller-sized copy of high-resolution video footage used in editing workflows. By drastically reducing file size and bitrates, it allows editors to smoothly playback, scrub, and color-grade resource-heavy 4K or 8K footage without taxing their computer's processing power
+- **DNxHR LB** - a highly efficient, lossy mezzanine video codec from Avid, optimized for offline editing, generating small file sizes, and delivering smooth, real-time playback performance even when scrubbing through complex high-resolution timelines.
+- **DNxHR SQ** - a lossy, 8-bit 4:2:2 intermediate codec from Avid, designed for editing high-resolution video (2K, UHD, and 4K). It acts as a visually lossless mezzanine format, balancing high-fidelity image retention with more manageable data rates and storage requirements compared to uncompressed video.
+- **DNxHD 36** - a highly compressed, 8-bit, low-bandwidth video codec from Avid, used for offline HD editing. Designed specifically for progressive film frame rates (like 1080p23.98 and 24p), it yields exceptionally small file sizes while maintaining excellent playback performance.
+- **ProRes LT** - a highly compressed, professional 10-bit 4:2:2 video codec from Apple. It requires about 70% of the data rate and yields 30% smaller file sizes than standard ProRes 422. It is the ideal format for workflows where storage space and data transfer speeds are limited, while maintaining visually lossless quality. 
+- **ProRes Proxy** - a highly compressed, low-data-rate video codec from Apple designed exclusively for offline editing. By drastically reducing file sizes and decoding processing power, it allows for smooth, multi-stream timeline playback on older or less powerful computers, or when handling massive 4K/8K files. 
+- **H.264** - a highly compressed, smaller-sized copy of high-resolution video footage used in editing workflows. By drastically reducing file size and bitrates, it allows editors to smoothly playback, scrub, and color-grade resource-heavy 4K or 8K footage without taxing their computer's processing power.
 - **DNxHR LB & H.264** - A new Avid 2025 offline proxy workflow format that generates both **DNxHR LB & H.264** proxy media, allowing the editors to choose between quality and performance in their offline workflows.
 
 ### LTO Generation
