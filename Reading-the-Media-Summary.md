@@ -82,7 +82,7 @@ Offload time is affected by:
 - Number of cards
 - Internal storage workflows, where applicable
 
-_Use the result as a planning estimate for DIT labor and turnaround, not as a guaranteed transfer duration. Factors such as shuttle or media reader cables, computer battery power and temperature, and type of memory cards may affect real world transfer times._
+_Use the result as a planning estimate for DIT labor and turnaround, not as a guaranteed transfer duration. Factors such as shuttle or media reader cables, hub speed, drive speeds, RAID performance, network performance, media verification software, file counts, number of copies, computer battery power and temperature, and other factors may affect real world transfer times. Use a conservative transfer speed when planning crew time._
 
 ## Camera Totals
 
