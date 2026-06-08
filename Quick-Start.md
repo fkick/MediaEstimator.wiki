@@ -6,7 +6,7 @@ This guide walks through creating a basic estimate.
 
 1. Open MediaEstimator.
 2. Click **Create New Project** or the **New Project** button in the toolbar.
-<p align="center"><img width="1400" height="900" alt="1  welcome_dark" src="https://github.com/user-attachments/assets/a3afb77a-4ef0-4c97-a38b-162d1028ba67" /></p>
+<p align="center"><img alt="1  welcome_dark" src="https://github.com/user-attachments/assets/a3afb77a-4ef0-4c97-a38b-162d1028ba67" /></p>
 
 3. Enter a **Project Name**.
 <p align="center"><img width="475" height="352" alt="2  New Project" src="https://github.com/user-attachments/assets/34fd43b4-5df2-4f87-835c-51af46e283a6" /></p>
