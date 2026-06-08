@@ -1,5 +1,3 @@
-# Projects
-
 Projects keep estimates separate for different productions, seasons, episodes, pilots, or planning scenarios.
 
 ## Project Sidebar
