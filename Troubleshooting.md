@@ -1,0 +1,107 @@
+# Troubleshooting
+
+## I Cannot Create Another Project
+
+Free access allows one project. Subscribe to Pro to create unlimited projects.
+
+You can also delete the existing project if you want to create a different free project.
+
+## I Cannot Add More Camera or Audio Rows
+
+Free access allows up to two total camera/audio rows in a project.
+
+Subscribe to Pro to add unlimited rows.
+
+## The Day Type Warning Will Not Go Away
+
+The shoot day type counts must add up to the **Days per Week** or **Days per Episode** value in Project Information.
+
+For example, if Days per Week is 5, your shoot day types might be:
+
+- Reality: 4
+- Interview: 1
+
+The total is 5, so the warning clears.
+
+## A Camera Dropdown Is Empty
+
+Camera choices depend on earlier selections.
+
+Select values in order:
+
+1. Manufacturer
+2. Camera
+3. Codec
+4. Resolution
+5. FPS
+6. Media Card
+
+Changing an earlier selection can reset later choices.
+
+## The Add Button Is Disabled
+
+For camera rows, complete all required recording and card selections.
+
+For audio rows, choose a valid audio card and make sure the track count and record hours are valid.
+
+## My Estimate Looks Too High
+
+Check these inputs:
+
+- Number of cameras or audio tracks
+- Roll/record hours per day
+- Shoot day type counts
+- Total shoot days
+- Copy count: Single, Dual, or Triple
+- Shuttle multi-day accumulation
+- Media card reuse
+- Shuttle reuse
+
+Dual and triple copy workflows intentionally increase media and shuttle estimates.
+
+## My Shuttle Count Looks Too High
+
+Check:
+
+- Shuttle capacity and unit, GB vs TB
+- Copy count
+- Multi-day accumulation
+- Allow Shuttle Reuse
+- Reuse window
+
+If shuttles are held for the full production, MediaEstimator estimates more shuttles than if reuse is enabled.
+
+## Offload Time Seems Different From Real Life
+
+Offload time is an estimate. Actual transfer times can change because of:
+
+- Card reader speed
+- Cable or hub speed
+- Shuttle drive speed
+- RAID performance
+- Network performance
+- Verification settings
+- File count and filesystem behavior
+- Concurrent copies
+
+Use a conservative transfer speed when planning crew time.
+
+## Print or Save PDF Opens the Subscription Window
+
+Printing and PDF export require Pro access. Subscribe or restore purchases, then try again.
+
+## Subscription Is Active But the App Still Shows Free
+
+Open **Manage** or **Subscribe**, then choose **Restore Purchases** or **Refresh Status**.
+
+Confirm you are signed into the same Apple account used for the subscription.
+
+## I Deleted a Project by Mistake
+
+Project deletion is permanent inside the app. If you maintain Mac backups, restore from your backup system.
+
+## Values Show N/A in the Spec Summary
+
+N/A means MediaEstimator does not have enough information to display that spec, or the spec is not applicable to that row.
+
+This can happen for inferred fields such as wrapper, bitrate, colorspace, bit depth, scanner mode, or audio-specific fields.
