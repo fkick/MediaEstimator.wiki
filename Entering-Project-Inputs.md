@@ -1,10 +1,7 @@
 The **Inputs** tab contains the assumptions used to calculate the estimate.
 
 ## Project Information
-<a href="https://github.com/user-attachments/assets/0cfeee98-a0ae-4082-8aec-ea1d800cd656">
 <p align="center"><img alt="4  Inputs_ProjInfo_Dark" src="https://github.com/user-attachments/assets/0cfeee98-a0ae-4082-8aec-ea1d800cd656" /></p>
-</a>
-
 
 Use this section to define the production schedule.
 
