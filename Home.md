@@ -12,6 +12,7 @@ This wiki is written for end users. It explains how to operate the app, what eac
 - [Reading the Media Summary](Reading-the-Media-Summary) - understand the estimate cards and totals.
 - [Using the Spec Summary](Using-the-Spec-Summary) - review camera/audio specs and add notes.
 - [Printing and PDF Export](Printing-and-PDF-Export) - print summaries or save them as PDFs.
+- [Appearance Control](Appearance-Control)
 - [Subscriptions](Subscriptions) - understand Free and Pro access.
 - [Troubleshooting](Troubleshooting) - resolve common issues.
 
