@@ -1,5 +1,3 @@
-# Quick Start
-
 This guide walks through creating a basic estimate.
 
 ## Create a Project
