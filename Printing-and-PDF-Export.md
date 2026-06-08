@@ -3,6 +3,7 @@ MediaEstimator can print or save summaries as PDF files.
 Printing and PDF export require Pro access.
 
 ## What Can Be Printed or Exported
+<p align="center"><img alt="33 Toolbar" src="https://github.com/user-attachments/assets/b9ce6fe8-fa30-4c78-88b5-fff2c6553a8d" /></p>
 
 The toolbar print and PDF buttons work for:
 
@@ -40,8 +41,11 @@ For Spec Summary output, choose:
 - **Include General Notes** to include the General Notes section.
 
 ## Page Orientation
+<p align="center"><img alt="34 MediaSummary" src="https://github.com/user-attachments/assets/ced9b952-43d5-49a9-9365-c2ed9913d043" /></p>
 
 Media Summary output uses portrait letter layout.
+
+<p align="center"><img alt="35 SpecSummary" src="https://github.com/user-attachments/assets/72657c35-9f1b-4949-b0ff-d1e09131fa0c" /></p>
 
 Spec Summary output uses landscape letter layout because the technical tables are wider.
 
