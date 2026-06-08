@@ -1,5 +1,3 @@
-# Entering Project Inputs
-
 The **Inputs** tab contains the assumptions used to calculate the estimate.
 
 ## Project Information
