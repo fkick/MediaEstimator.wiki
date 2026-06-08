@@ -1,3 +1,5 @@
+Below are some common issues that users face with MediaEstimator. If you do not see issue below, please file a [Bug Report](https://github.com/fkick/MediaEstimator/issues) using GitHub.
+ 
 ## I Cannot Create Another Project
 
 Free access allows one project. Subscribe to Pro to create unlimited projects.
