@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## I Cannot Create Another Project
 
 Free access allows one project. Subscribe to Pro to create unlimited projects.
@@ -13,6 +11,7 @@ Free access allows up to two total camera/audio rows in a project.
 Subscribe to Pro to add unlimited rows.
 
 ## The Day Type Warning Will Not Go Away
+<p align="center"><img alt="36 Day_type_warning_light" src="https://github.com/user-attachments/assets/dc7bc792-6df1-4e99-abcd-4b0c10e55489" /></p>
 
 The shoot day type counts must add up to the **Days per Week** or **Days per Episode** value in Project Information.
 
