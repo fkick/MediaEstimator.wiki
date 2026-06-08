@@ -1,5 +1,3 @@
-# Subscriptions
-
 MediaEstimator has Free and Pro access.
 
 ## Free Access
