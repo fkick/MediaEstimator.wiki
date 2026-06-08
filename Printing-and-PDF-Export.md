@@ -41,7 +41,10 @@ For Spec Summary output, choose:
 - **Include General Notes** to include the General Notes section.
 
 ## Page Orientation
-<p align="center"><img alt="34 MediaSummary" src="https://github.com/user-attachments/assets/ced9b952-43d5-49a9-9365-c2ed9913d043" /></p>
+<p align="center">
+<img alt="34 MediaSummary" src="https://github.com/user-attachments/assets/f7a44ef0-1530-4520-8a47-7a0b90b4a34a" /> <img alt="34 MediaSummaryp2" src="https://github.com/user-attachments/assets/3f0ab412-7ea6-4d93-a262-5e0839faeaad" />
+
+</p>
 
 Media Summary output uses portrait letter layout.
 
