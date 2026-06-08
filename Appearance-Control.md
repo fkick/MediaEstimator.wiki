@@ -3,7 +3,7 @@
 MediaEstimator includes an appearance control so you can choose the visual mode that is most comfortable for your workspace.
 
 ## Toolbar Appearance Button
-<img alt="37  Appearance" src="https://github.com/user-attachments/assets/9a073308-ca5b-45ef-8444-375fcb3191a9" />
+<img width="100" alt="37  Appearance" src="https://github.com/user-attachments/assets/9a073308-ca5b-45ef-8444-375fcb3191a9" />
 
 The toolbar includes a half-sun appearance button.
 
