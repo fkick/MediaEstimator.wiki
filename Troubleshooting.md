@@ -1,4 +1,4 @@
-Below are some common issues that users face with MediaEstimator. If you do not see issue below, please file a [Bug Report](https://github.com/fkick/MediaEstimator/issues) using GitHub.
+Below are some common issues that users face with MediaEstimator. If you do not see issue below, please file a [Bug Report](https://github.com/fkick/MediaEstimator/issues/new?template=bug_report.md) using GitHub.
  
 ## I Cannot Create Another Project
 
