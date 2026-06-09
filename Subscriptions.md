@@ -4,11 +4,13 @@ MediaEstimator has Free and Pro access.
 
 Free access allows:
 
-- One project
+- One active project
 - Up to two total camera/audio rows
 - Viewing project inputs, Media Summary, and Spec Summary
 
 When you reach a free limit, MediaEstimator opens the subscription window or shows a prompt to subscribe.
+
+Projects in Recently Deleted do not count against the one active project limit.
 
 ## Pro Access
 
