@@ -7,7 +7,7 @@ This wiki is written for end users. It explains how to operate the app, what eac
 ## Wiki Pages
 
 - [Quick Start](Quick-Start) - create your first project and generate an estimate.
-- [Projects](Projects) - create, select, duplicate, and delete projects.
+- [Projects](Projects) - create, select, duplicate, delete, restore, and permanently remove projects.
 - [Entering Project Inputs](Entering-Project-Inputs) - fill out project, shoot day, shuttle, camera, audio, and analysis settings.
 - [Reading the Media Summary](Reading-the-Media-Summary) - understand the estimate cards and totals.
 - [Using the Spec Summary](Using-the-Spec-Summary) - review camera/audio specs and add notes.
