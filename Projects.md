@@ -52,6 +52,48 @@ Confirm the delete alert to move the project to Recently Deleted.
 
 Deleted projects do not open in the detail view and do not count against the free active-project limit.
 
+## Show or Hide Recently Deleted
+
+Recently Deleted is hidden by default.
+
+<p align="center"><img alt="38  Recently_Deleted" src="https://github.com/user-attachments/assets/cde4db58-1640-4a3d-b95c-b3c61ece155f" /></p>
+
+When deleted projects exist, a **Show Recently Deleted** button appears at the bottom of the sidebar. Click it to show deleted projects.
+
+Click **Hide Recently Deleted** to hide the section again.
+
+MediaEstimator remembers this sidebar preference. If the last deleted project is restored or permanently deleted, Recently Deleted hides automatically.
+
+## Restore a Deleted Project
+<p align="center"><img alt="39  Project_Recently_Deleted" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
+
+1. Click **Show Recently Deleted** at the bottom of the sidebar.
+2. Move the pointer over the deleted project.
+3. Click the restore button.
+
+You can also Control-click or right-click the deleted project and choose **Restore**.
+
+Restoring a project clears its deleted status and moves it back to the main Projects section.
+
+## Delete a Project Permanently
+
+Use permanent deletion only when you are sure you no longer need the project.
+
+1. Click **Show Recently Deleted** at the bottom of the sidebar.
+2. Move the pointer over the deleted project.
+3. Click the trash button.
+4. Confirm **Delete Permanently**.
+
+You can also Control-click or right-click the deleted project and choose **Delete Permanently**.
+
+Permanently deleted projects cannot be restored from Recently Deleted.
+
+## Automatic Cleanup
+
+Projects remain in Recently Deleted for up to 30 days.
+
+After 30 days, MediaEstimator automatically removes recently deleted projects permanently.
+
 ## Saving
 
 MediaEstimator saves project changes automatically. There is no manual Save command for project data.
