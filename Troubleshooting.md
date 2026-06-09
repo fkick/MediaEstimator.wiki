@@ -4,7 +4,7 @@ Below are some common issues that users face with MediaEstimator. If you do not 
 
 Free access allows one project. Subscribe to Pro to create unlimited projects.
 
-You can also delete the existing project if you want to create a different free project.
+You can also delete the existing active project if you want to create a different free project. Deleted projects move to Recently Deleted and do not count against the free active-project limit.
 
 ## I Cannot Add More Camera or Audio Rows
 
@@ -99,7 +99,29 @@ Confirm you are signed into the same Apple account used for the subscription.
 
 ## I Deleted a Project by Mistake
 
-Project deletion is permanent inside the app. If you maintain Mac backups, restore from your backup system.
+Deleted projects move to Recently Deleted first.
+
+<p align="center"><img alt="39  Project_Recently_Deleted" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
+
+To restore one:
+
+1. Click **Show Recently Deleted** at the bottom of the sidebar.
+2. Move the pointer over the deleted project.
+3. Click the restore button.
+
+You can also Control-click or right-click the deleted project and choose **Restore**.
+
+Recently deleted projects are automatically removed after 30 days. Projects that have been permanently deleted cannot be restored from inside MediaEstimator.
+
+## I Cannot See Recently Deleted
+
+Recently Deleted is hidden by default.
+
+<p align="center"><img alt="38  Recently_Deleted" src="https://github.com/user-attachments/assets/cde4db58-1640-4a3d-b95c-b3c61ece155f" /></p>
+
+The **Show Recently Deleted** button appears at the bottom of the sidebar when deleted projects exist.
+
+If no deleted projects exist, the button and section are hidden.
 
 ## Values Show N/A in the Spec Summary
 
