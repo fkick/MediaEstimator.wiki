@@ -3,12 +3,14 @@ Projects keep estimates separate for different productions, seasons, episodes, p
 ## Project Sidebar
 <p align="center"><img alt="11  ProjectSidebar" src="https://github.com/user-attachments/assets/455b12f8-b5c9-4f85-b5ca-35cddb3e2d6d" /></p>
 
-The left sidebar lists all saved projects. Each row shows:
+The left sidebar lists active projects in the **Projects** section. Each row shows:
 
 - Project name
 - Network or studio, when entered
 
 Select a project to open its detail view.
+
+Deleted projects can appear in a separate **Recently Deleted** section when that section is shown.
 
 ## Create a New Project
 
@@ -36,12 +38,19 @@ Use duplicates to compare different camera packages, shuttle workflows, copy cou
 
 ## Delete a Project
 
-1. Control-click or right-click a project in the sidebar.
-<p align="center"><img alt="12 ProjectSidebar_Delete" src="https://github.com/user-attachments/assets/e1b2bb7e-fb14-4e6c-9ef4-e0794da9d3f9" /></p>
+<p align="center">
+<img alt="12 ProjectSidebar_Delete_v2" src="https://github.com/user-attachments/assets/af43f551-b9b8-436c-b1f5-0c0f5b374e62" /></p>
 
-2. Choose **Delete**.
+Deleting a project moves it to **Recently Deleted**. It is not permanently removed right away.
 
-Deleted projects are permanently removed.
+You can delete a project in either of these ways:
+
+- Select an active project, then click the **Delete Project** toolbar button.
+- Control-click or right-click an active project in the sidebar, then choose **Delete**.
+
+Confirm the delete alert to move the project to Recently Deleted.
+
+Deleted projects do not open in the detail view and do not count against the free active-project limit.
 
 ## Saving
 
