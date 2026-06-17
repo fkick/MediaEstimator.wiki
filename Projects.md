@@ -62,7 +62,7 @@ When deleted projects exist, a **Show Recently Deleted** button appears at the b
 
 Click **Hide Recently Deleted** to hide the section again.
 
-MediaEstimator remembers this sidebar preference. If the last deleted project is restored or permanently deleted, Recently Deleted hides automatically.
+Media Estimator remembers this sidebar preference. If the last deleted project is restored or permanently deleted, Recently Deleted hides automatically.
 
 ## Restore a Deleted Project
 <p align="center"><img alt="39  Project_Recently_Deleted" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
@@ -92,10 +92,10 @@ Permanently deleted projects cannot be restored from Recently Deleted.
 
 Projects remain in Recently Deleted for up to 30 days.
 
-After 30 days, MediaEstimator automatically removes recently deleted projects permanently.
+After 30 days, Media Estimator automatically removes recently deleted projects permanently.
 
 ## Saving
 
-MediaEstimator saves project changes automatically. There is no manual Save command for project data.
+Media Estimator saves project changes automatically. There is no manual Save command for project data.
 
 If you switch projects, the selected project opens to the **Inputs** tab.
