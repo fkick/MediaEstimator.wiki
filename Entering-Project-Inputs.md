@@ -96,7 +96,7 @@ Copy count affects total media volume and minimum shuttle count.
 
 ### Multi-Day Accumulation
 
-When enabled, MediaEstimator treats the shuttle as holding multiple days of media and applies a 10% free-space overhead.
+When enabled, Media Estimator treats the shuttle as holding multiple days of media and applies a 10% free-space overhead.
 
 When disabled, each shoot day uses fresh shuttles.
 
@@ -161,7 +161,7 @@ Audio rows use PCM 48k/24-bit BWF-style estimates. This will be expanded in a fu
 
 Enable **Allow Media Card Reuse** when production can reuse cards after a hold period.
 
-Set the reuse window in days. When disabled, MediaEstimator assumes media cards are held for the full length of production.
+Set the reuse window in days. When disabled, Media Estimator assumes media cards are held for the full length of production.
 
 ## Analysis Options
 <p align="center"><img alt="13  Inputs_Analysis" src="https://github.com/user-attachments/assets/ec661dea-ad8a-4925-8716-32661f10ed63" /></p>
