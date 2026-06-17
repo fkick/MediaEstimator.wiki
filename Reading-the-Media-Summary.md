@@ -14,7 +14,7 @@ The header shows project name, Network/Studio, Line Producer or Production Manag
 
 This section breaks down each shoot day type.
 
-For each day type, MediaEstimator shows:
+For each day type, Media Estimator shows:
 
 - **Daily raw media** in GB/day
 - **Raw single copy** in TB/day
