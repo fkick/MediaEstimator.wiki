@@ -1,4 +1,4 @@
-MediaEstimator can print or save summaries as PDF files.
+Media Estimator can print or save summaries as PDF files.
 
 Printing and PDF export require Pro access.
 
@@ -21,7 +21,7 @@ The **Inputs** tab is not printable from the toolbar.
 5. Choose a location and filename in the save panel.
 6. Click **Save**.
 
-MediaEstimator suggests a default filename based on the selected summary and project name.
+Media Estimator suggests a default filename based on the selected summary and project name.
 
 ## Print a Summary
 
