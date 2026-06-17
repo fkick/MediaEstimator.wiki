@@ -63,7 +63,7 @@ General notes can be included or excluded when printing or exporting the Spec Su
 ## Printed Spec Summary Layouts
 <p align="center"><img alt="32  Spec_Print_Options" src="https://github.com/user-attachments/assets/cff982b8-41f2-43ba-8371-bb64d846cd11" /></p>
 
-When you print or save the Spec Summary, MediaEstimator asks for output options:
+When you print or save the Spec Summary, Media Estimator asks for output options:
 
 - **All Shoot Day Types** - one combined spec summary.
 - **Separate by Shoot Day Type** - separate sections/pages by shoot day type.
