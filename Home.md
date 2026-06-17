@@ -1,6 +1,6 @@
-# MediaEstimator User Manual
+# Media Estimator User Manual
 
-MediaEstimator helps production teams estimate media requirements before and during a shoot. Use it to plan raw media storage, proxy storage, media cards, production shuttles, offload time, camera/audio recording hours, and LTO archive needs.
+Media Estimator helps production teams estimate media requirements before and during a shoot. Use it to plan raw media storage, proxy storage, media cards, production shuttles, offload time, camera/audio recording hours, and LTO archive needs.
 
 This wiki is written for end users. It explains how to operate the app, what each input means, and how to read the results.
 
@@ -16,9 +16,9 @@ This wiki is written for end users. It explains how to operate the app, what eac
 - [Subscriptions](Subscriptions) - understand Free and Pro access.
 - [Troubleshooting](Troubleshooting) - resolve common issues.
 
-## What MediaEstimator Calculates
+## What Media Estimator Calculates
 
-MediaEstimator uses your project schedule, shoot day types, camera rows, audio rows, card choices, shuttle settings, proxy codec, and LTO generation to estimate:
+Media Estimator uses your project schedule, shoot day types, camera rows, audio rows, card choices, shuttle settings, proxy codec, and LTO generation to estimate:
 
 - Daily raw media by shoot day type
 - Weekly, episode, season, series, film, or project totals
