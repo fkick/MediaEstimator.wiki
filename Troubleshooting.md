@@ -1,4 +1,4 @@
-Below are some common issues that users face with MediaEstimator. If you do not see issue below, please file a [Bug Report](https://github.com/fkick/MediaEstimator/issues/new?template=bug_report.md) using GitHub.
+Below are some common issues that users face with Media Estimator. If you do not see issue below, please file a [Bug Report](https://github.com/fkick/MediaEstimator/issues/new?template=bug_report.md) using GitHub.
  
 ## I Cannot Create Another Project
 
@@ -70,7 +70,7 @@ Check:
 - Allow Shuttle Reuse
 - Reuse window
 
-If shuttles are held for the full production, MediaEstimator estimates more shuttles than if reuse is enabled.
+If shuttles are held for the full production, Media Estimator estimates more shuttles than if reuse is enabled.
 
 ## Offload Time Seems Different From Real Life
 
@@ -111,7 +111,7 @@ To restore one:
 
 You can also Control-click or right-click the deleted project and choose **Restore**.
 
-Recently deleted projects are automatically removed after 30 days. Projects that have been permanently deleted cannot be restored from inside MediaEstimator.
+Recently deleted projects are automatically removed after 30 days. Projects that have been permanently deleted cannot be restored from inside Media Estimator.
 
 ## I Cannot See Recently Deleted
 
@@ -125,6 +125,6 @@ If no deleted projects exist, the button and section are hidden.
 
 ## Values Show N/A in the Spec Summary
 
-N/A means MediaEstimator does not have enough information to display that spec, or the spec is not applicable to that row.
+N/A means Media Estimator does not have enough information to display that spec, or the spec is not applicable to that row.
 
 This can happen for inferred fields such as wrapper, bitrate, colorspace, bit depth, scanner mode, or audio-specific fields.
