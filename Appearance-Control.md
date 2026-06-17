@@ -1,6 +1,6 @@
 <p align="center"><img alt="33 Toolbar" src="https://github.com/user-attachments/assets/b9ce6fe8-fa30-4c78-88b5-fff2c6553a8d" /></p>
 
-MediaEstimator includes an appearance control so you can choose the visual mode that is most comfortable for your workspace.
+Media Estimator includes an appearance control so you can choose the visual mode that is most comfortable for your workspace.
 
 ## Toolbar Appearance Button
 <img width="100" alt="37  Appearance" src="https://github.com/user-attachments/assets/9a073308-ca5b-45ef-8444-375fcb3191a9" />
@@ -23,14 +23,14 @@ You can also use the app menu item named **Appearance**.
 The menu offers:
 
 - **System** - follow the current macOS appearance.
-- **Light** - keep MediaEstimator in Light Mode.
-- **Dark** - keep MediaEstimator in Dark Mode.
+- **Light** - keep Media Estimator in Light Mode.
+- **Dark** - keep Media Estimator in Dark Mode.
 
 Use **System** when you want the app to follow your Mac's system-wide appearance setting.
 
 ## Saved Preference
 
-MediaEstimator remembers your selected appearance. The next time you open the app, it restores the last appearance mode you chose.
+Media Estimator remembers your selected appearance. The next time you open the app, it restores the last appearance mode you chose.
 
 ## Summary and PDF Output
 
