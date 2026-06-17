@@ -1,4 +1,4 @@
-MediaEstimator has Free and Pro access.
+Media Estimator has Free and Pro access.
 
 ## Free Access
 
@@ -8,13 +8,13 @@ Free access allows:
 - Up to two total camera/audio rows
 - Viewing project inputs, Media Summary, and Spec Summary
 
-When you reach a free limit, MediaEstimator opens the subscription window or shows a prompt to subscribe.
+When you reach a free limit, Media Estimator opens the subscription window or shows a prompt to subscribe.
 
 Projects in Recently Deleted do not count against the one active project limit.
 
 ## Pro Access
 
-MediaEstimator Pro unlocks:
+Media Estimator Pro unlocks:
 
 - Unlimited projects
 - Unlimited camera and audio rows
@@ -29,7 +29,7 @@ The subscription window may show monthly and annual options. The toolbar shows w
 2. Choose a plan.
 3. Complete the purchase using the App Store purchase flow.
 
-After purchase, MediaEstimator refreshes subscription status automatically.
+After purchase, Media Estimator refreshes subscription status automatically.
 
 ## Manage a Subscription
 
@@ -48,11 +48,11 @@ Use **Restore Purchases** in the subscription window if you already subscribed o
 
 ## Price Increase Consent
 
-If Apple requires consent for a subscription price increase, MediaEstimator shows a banner at the top of the app. Click **Review** to open subscription options and respond.
+If Apple requires consent for a subscription price increase, Media Estimator shows a banner at the top of the app. Click **Review** to open subscription options and respond.
 
 ## Terms and Privacy
 
 The subscription window links to:
 
 - Apple's standard Terms of Use
-- MediaEstimator privacy policy
+- Media Estimator privacy policy
