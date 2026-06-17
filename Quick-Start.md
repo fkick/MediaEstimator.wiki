@@ -2,7 +2,7 @@ This guide walks through creating a basic estimate.
 
 ## Create a Project
 
-1. Open MediaEstimator.
+1. Open Media Estimator.
 2. Click **Create New Project** or the **New Project** button in the toolbar.
 <p align="center"><img alt="1  welcome_dark" src="https://github.com/user-attachments/assets/a3afb77a-4ef0-4c97-a38b-162d1028ba67" /></p>
 
@@ -35,7 +35,7 @@ In **Shoot Day Types**, enter the kinds of production days you need to estimate,
 
 Set how many of each type occur per week or per episode. The total should match the Days per Week or Days per Episode value from Project Information.
 
-If the totals do not match, MediaEstimator shows a warning so you can adjust the day type counts.
+If the totals do not match, Media Estimator shows a warning so you can adjust the day type counts.
 
 ## Configure the Production Media Shuttle
 <p align="center"><img alt="6  Inputs_ProdMedia_Dark" src="https://github.com/user-attachments/assets/0bc4fc51-c98f-4029-91a9-ea188c86206b" /></p>
@@ -73,4 +73,4 @@ Use the segmented control at the top of the project window:
 - **Media Summary** - review storage, card, shuttle, offload, hour, and LTO estimates.
 - **Spec Summary** - review camera/audio technical specs and add general notes.
 
-MediaEstimator updates the estimate automatically as you edit inputs.
+Media Estimator updates the estimate automatically as you edit inputs.
