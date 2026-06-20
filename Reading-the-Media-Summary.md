@@ -39,7 +39,14 @@ It shows:
 - Offload hours for the period
 - Shuttles needed for the period
 
+When more than one DIT is set for a project, _Elapsed Offload Hours_ will show the number of DITs used to estimate offload times for the given period. 
+<p align="center">
+<img  alt="17  Period_totals_wk_light_v2 2" src="https://github.com/user-attachments/assets/6d02ada2-4aae-43a0-a5b0-f33d49af51b8" />
+</p>
+
 When shuttle accumulation or reuse is enabled, the shuttle estimate reflects those settings.
+<p align="center"><img alt="Inputs, Multi-day and Allow Shuttle Enabled" src="https://github.com/user-attachments/assets/b33d0aa6-7b44-4b3d-b4f9-c219bac4ea2c" /> </p>
+
 
 ## Project or Season/Series Totals
 <p align="center">
@@ -83,7 +90,9 @@ If **Allow Media Card Reuse** is enabled, the section title indicates the reuse 
 The table also includes shuttle counts for the configured shuttle type.
 
 ## DIT Processing Time
-<p align="center"><img alt="23  DIT_Time_Light" src="https://github.com/user-attachments/assets/55956ed2-f935-40ce-9be4-1d0a33617c83" /></p>
+<p align="center"><img alt="23  DIT_Time_Light" src="https://github.com/user-attachments/assets/55956ed2-f935-40ce-9be4-1d0a33617c83" />
+<img alt="23  DIT_Time_Light_v2 2" src="https://github.com/user-attachments/assets/f9ee6a05-ef67-48a2-9022-8596e326f329" />
+</p>
 
 This section estimates offload hours.
 
@@ -94,6 +103,9 @@ Offload time is affected by:
 - Shuttle transfer speed
 - Number of cards
 - Internal storage workflows, where applicable
+- Number of DITs/Media Managers assigned to the project.
+
+**NOTE: When multiple DITs/Media Managers or processing computers are set in the Inputs Tab for the project, the _Elapsed Off Hours_ summary assumes work is distributed across all DITs. Actual labor hour estimates for the DITs will be listed under the totals as "Labor DIT-hrs".**
 
 _Use the result as a planning estimate for DIT labor and turnaround, not as a guaranteed transfer duration. Factors such as shuttle or media reader cables, hub speed, drive speeds, RAID performance, network performance, media verification software, file counts, number of copies, computer battery power and temperature, and other factors may affect real world transfer times. Use a conservative transfer speed when planning crew time._
 
