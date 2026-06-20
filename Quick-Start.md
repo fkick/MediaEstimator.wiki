@@ -38,16 +38,17 @@ Set how many of each type occur per week or per episode. The total should match 
 If the totals do not match, Media Estimator shows a warning so you can adjust the day type counts.
 
 ## Configure the Production Media Shuttle
-<p align="center"><img alt="6  Inputs_ProdMedia_Dark" src="https://github.com/user-attachments/assets/0bc4fc51-c98f-4029-91a9-ea188c86206b" /></p>
+<p align="center"><img alt="6  Inputs_ProdMedia_Dark_2 1" src="https://github.com/user-attachments/assets/d87c8d34-80c0-4768-a22c-51c58d342b5c" /></p>
 
 In **Production Media Shuttle**:
 
-1. Choose a shuttle type, such as SSD, Hard Drive, Desktop RAID, or Network Attached Storage.
-2. Confirm or adjust the transfer speed in MB/s.
-3. Enter the shuttle storage capacity and choose GB or TB.
-4. Choose the copy count: Single, Dual, or Triple.
-5. Decide whether shuttles accumulate multiple days of media.
-6. Decide whether shuttles can be reused after a set number of days.
+1. Set the number of DITs, Media Managers, or offload computer kits to be used for processing media.
+2. Choose a shuttle type, such as SSD, Hard Drive, Desktop RAID, or Network Attached Storage.
+3. Confirm or adjust the transfer speed in MB/s.
+4. Enter the shuttle storage capacity and choose GB or TB.
+5. Choose the copy count: Single, Dual, or Triple.
+6. Decide whether shuttles accumulate multiple days of media.
+7. Decide whether shuttles can be reused after a set number of days.
 
 ## Add Camera and Audio Rows
 <p align="center"><img alt="7  Inputs_Cam_Audio_Dark" src="https://github.com/user-attachments/assets/1a100bdb-bf8a-48ec-8cec-40dd4b2b5d6b" /></p>
