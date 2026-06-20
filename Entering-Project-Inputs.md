@@ -58,9 +58,12 @@ Use **Add Day Type** to add more. Use the remove button to delete a day type. At
 If a day type is deleted, camera and audio rows assigned to that day type are also removed.
 
 ## Production Media Shuttle
-<p align="center"><img alt="6  Inputs_ProdMedia_Dark" src="https://github.com/user-attachments/assets/0bc4fc51-c98f-4029-91a9-ea188c86206b" /></p>
+<p align="center"><img alt="6  Inputs_ProdMedia_Dark_2 1" src="https://github.com/user-attachments/assets/d87c8d34-80c0-4768-a22c-51c58d342b5c" /></p>
 
 This section estimates the shuttle media needed to transport or hold production media.
+
+### Number of DITs / Media Managers 
+Set the number of DITs, Media Managers, or offload computer kits to be used for processing media from camera cards to shuttles. Increasing the number of DITs/media managers reduces estimated elapsed offload time, while total labor hours are still shown in the summary.
 
 ### Shuttle Type
 
