@@ -11,6 +11,7 @@ This wiki is written for end users. It explains how to operate the app, what eac
 - [Entering Project Inputs](Entering-Project-Inputs) - fill out project, shoot day, shuttle, camera, audio, and analysis settings.
 - [Reading the Media Summary](Reading-the-Media-Summary) - understand the estimate cards and totals.
 - [Using the Spec Summary](Using-the-Spec-Summary) - review camera/audio specs and add notes.
+- [Importing and Exporting Projects](Importing-and-Exporting-Projects) - import/export project files for archival or sharing
 - [Printing and PDF Export](Printing-and-PDF-Export) - print summaries or save them as PDFs.
 - [Appearance Control](Appearance-Control) - switch between Light Mode, Dark Mode, and System appearance.
 - [Subscriptions](Subscriptions) - understand Free and Pro access.
