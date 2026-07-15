@@ -13,7 +13,7 @@ Free access allows up to two total camera/audio rows in a project.
 Subscribe to Pro to add unlimited rows.
 
 ## The Day Type Warning Will Not Go Away
-<p align="center"><img alt="36 Day_type_warning_light" src="https://github.com/user-attachments/assets/dc7bc792-6df1-4e99-abcd-4b0c10e55489" /></p>
+<p align="center"><img alt="Shoot Day Warning" src="https://github.com/user-attachments/assets/dc7bc792-6df1-4e99-abcd-4b0c10e55489" /></p>
 
 The shoot day type counts must add up to the **Days per Week** or **Days per Episode** value in Project Information.
 
@@ -101,7 +101,7 @@ Confirm you are signed into the same Apple account used for the subscription.
 
 Deleted projects move to Recently Deleted first.
 
-<p align="center"><img alt="39  Project_Recently_Deleted" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
+<p align="center"><img alt="Recently Deleted Projects" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
 
 To restore one:
 
@@ -117,7 +117,7 @@ Recently deleted projects are automatically removed after 30 days. Projects that
 
 Recently Deleted is hidden by default.
 
-<p align="center"><img alt="38  Recently_Deleted" src="https://github.com/user-attachments/assets/cde4db58-1640-4a3d-b95c-b3c61ece155f" /></p>
+<p align="center"><img alt="Recently Deleted Button" src="https://github.com/user-attachments/assets/cde4db58-1640-4a3d-b95c-b3c61ece155f" /></p>
 
 The **Show Recently Deleted** button appears at the bottom of the sidebar when deleted projects exist.
 

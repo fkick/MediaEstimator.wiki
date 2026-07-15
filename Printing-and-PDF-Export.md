@@ -3,7 +3,7 @@ Media Estimator can print or save summaries as PDF files.
 Printing and PDF export require Pro access.
 
 ## What Can Be Printed or Exported
-<p align="center"><img alt="33 Toolbar" src="https://github.com/user-attachments/assets/b9ce6fe8-fa30-4c78-88b5-fff2c6553a8d" /></p>
+<p align="center"><img alt="Main Toolbar" src="images/Toolbar.png" /></p>
 
 The toolbar print and PDF buttons work for:
 
@@ -42,13 +42,13 @@ For Spec Summary output, choose:
 
 ## Page Orientation
 <p align="center">
-<img alt="34 MediaSummary" src="https://github.com/user-attachments/assets/f7a44ef0-1530-4520-8a47-7a0b90b4a34a" /> <img alt="34 MediaSummaryp2" src="https://github.com/user-attachments/assets/3f0ab412-7ea6-4d93-a262-5e0839faeaad" />
+<img alt="Media Summary Example" src="https://github.com/user-attachments/assets/f7a44ef0-1530-4520-8a47-7a0b90b4a34a" /> <img alt="Media Summary Example Page 2" src="https://github.com/user-attachments/assets/3f0ab412-7ea6-4d93-a262-5e0839faeaad" />
 
 </p>
 
 Media Summary output uses portrait letter layout.
 
-<p align="center"><img alt="35 SpecSummary" src="https://github.com/user-attachments/assets/72657c35-9f1b-4949-b0ff-d1e09131fa0c" /></p>
+<p align="center"><img alt="Production Spec Sheet Summary" src="https://github.com/user-attachments/assets/72657c35-9f1b-4949-b0ff-d1e09131fa0c" /></p>
 
 Spec Summary output uses landscape letter layout because the technical tables are wider.
 

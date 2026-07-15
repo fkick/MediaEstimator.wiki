@@ -1,7 +1,7 @@
 The **Inputs** tab contains the assumptions used to calculate the estimate.
 
 ## Project Information
-<p align="center"><img alt="4  Inputs_ProjInfo_Dark" src="https://github.com/user-attachments/assets/0cfeee98-a0ae-4082-8aec-ea1d800cd656" /></p>
+<p align="center"><img alt="Project Information Inputs" src="https://github.com/user-attachments/assets/0cfeee98-a0ae-4082-8aec-ea1d800cd656" /></p>
 
 Use this section to define the production schedule.
 
@@ -43,7 +43,7 @@ The total number of shoot days for the project, season, series, or film.
 The number of production days in each weekly or episode period. Shoot day type counts should add up to this number.
 
 ## Shoot Day Types
-<p align="center"><img alt="5  Inputs_DayTypes_Dark" src="https://github.com/user-attachments/assets/2103280e-27b3-43fe-8ede-0a88a71cd10a" /></p>
+<p align="center"><img alt="Shoot Day Types" src="https://github.com/user-attachments/assets/2103280e-27b3-43fe-8ede-0a88a71cd10a" /></p>
 
 
 Shoot day types let you model different production days separately. For example, a reality day may use more cameras than an interview day.
@@ -58,7 +58,7 @@ Use **Add Day Type** to add more. Use the remove button to delete a day type. At
 If a day type is deleted, camera and audio rows assigned to that day type are also removed.
 
 ## Production Media Shuttle
-<p align="center"><img alt="6  Inputs_ProdMedia_Dark_2 1" src="https://github.com/user-attachments/assets/d87c8d34-80c0-4768-a22c-51c58d342b5c" /></p>
+<p align="center"><img alt="Production Media Shuttle Inputs" src="https://github.com/user-attachments/assets/d87c8d34-80c0-4768-a22c-51c58d342b5c" /></p>
 
 This section estimates the shuttle media needed to transport or hold production media.
 
@@ -110,7 +110,7 @@ Enable this when shuttles can return to production and be reused after a set hol
 Set the **Reuse Window** to the number of days production should hold a shuttle before it can be reused.
 
 ## Camera & Audio Sources
-<p align="center"><img alt="7  Inputs_Cam_Audio_Dark" src="https://github.com/user-attachments/assets/1a100bdb-bf8a-48ec-8cec-40dd4b2b5d6b" /></p>
+<p align="center"><img alt="Camera & Audio Sources" src="https://github.com/user-attachments/assets/1a100bdb-bf8a-48ec-8cec-40dd4b2b5d6b" /></p>
 
 This section defines what is recorded on each shoot day type.
 
@@ -124,7 +124,7 @@ Choose **Manual** to keep the current row order.
 
 ### Add a Camera Row
 
-<p align="center"><img width="800" alt="8  Add_Camera_Row_Dar" src="https://github.com/user-attachments/assets/913995f7-c54d-4646-b0ca-ce73cb0281fa" /></p>
+<p align="center"><img width="800" alt="Add Camera Row" src="https://github.com/user-attachments/assets/913995f7-c54d-4646-b0ca-ce73cb0281fa" /></p>
 
 1. Click **Add Camera Row**.
 2. Set **Number of Cameras**.
@@ -148,17 +148,20 @@ Click an existing camera row to open it. Make changes, then click **Save**.
 You can also duplicate or delete rows using the row actions.
 
 ### Add an Audio Row
-<p align="center"><img width="800" alt="9  Add_Audio_Row_Dark" src="https://github.com/user-attachments/assets/ed11d0e7-2960-44fc-9ff9-4961acb5bcfe" /></p>
+<p align="center"><img width="800" alt="Add Audio Row" src="images/Add-Audio-Row-Expanded.png" /></p>
 
 
 1. Click **Add Audio Row**.
-2. Set **Audio Tracks**.
-3. Optionally enter an **Audio Bag/Recorder Label**.
-4. Enter **Record Hours/Day**.
-5. Choose an **Audio Card**.
-6. Click **Add**.
+2. Select the **Audio Recording Format**
+3. Set the number of **Audio Tracks**.
+4. Depending on the **Audio Recording Format** selected, choose values for **Sample Rate**, **Bit Depth**, or **Bitrate**. 
 
-Audio rows use PCM 48k/24-bit BWF-style estimates. This will be expanded in a future update.
+*NOTE: Uncompressed formats will require  **Sample Rate** & **Bit Depth**, while compressed formats will require **Bitrate***
+
+5. Optionally enter an **Audio Bag/Recorder Label**.
+6. Enter **Record Hours/Day**.
+7. Choose an **Audio Card**.
+8. Click **Add**.
 
 ### Media Card Reuse
 
@@ -167,7 +170,7 @@ Enable **Allow Media Card Reuse** when production can reuse cards after a hold p
 Set the reuse window in days. When disabled, Media Estimator assumes media cards are held for the full length of production.
 
 ## Analysis Options
-<p align="center"><img alt="13  Inputs_Analysis" src="https://github.com/user-attachments/assets/ec661dea-ad8a-4925-8716-32661f10ed63" /></p>
+<p align="center"><img alt="Proxy & LTO Estimate Settings" src="https://github.com/user-attachments/assets/ec661dea-ad8a-4925-8716-32661f10ed63" /></p>
 
 
 ### Offline Proxy Codec

@@ -1,9 +1,9 @@
-<p align="center"><img alt="33 Toolbar" src="https://github.com/user-attachments/assets/b9ce6fe8-fa30-4c78-88b5-fff2c6553a8d" /></p>
+<p align="center"><img alt="Main Toolbar" src="https://github.com/user-attachments/assets/b9ce6fe8-fa30-4c78-88b5-fff2c6553a8d" /></p>
 
 Media Estimator includes an appearance control so you can choose the visual mode that is most comfortable for your workspace.
 
 ## Toolbar Appearance Button
-<img width="100" alt="37  Appearance" src="https://github.com/user-attachments/assets/9a073308-ca5b-45ef-8444-375fcb3191a9" />
+<img width="100" alt="Appearance Button" src="https://github.com/user-attachments/assets/9a073308-ca5b-45ef-8444-375fcb3191a9" />
 
 The toolbar includes a half-sun appearance button.
 
