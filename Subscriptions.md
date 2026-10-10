@@ -20,6 +20,7 @@ Media Estimator Pro unlocks:
 - Unlimited camera and audio rows
 - Printing
 - PDF export
+- iCloud Project Sync
 
 The subscription window may show monthly and annual options. The toolbar shows whether the current plan is Free, Monthly, or Annual.
 

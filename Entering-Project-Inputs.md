@@ -1,7 +1,7 @@
 The **Inputs** tab contains the assumptions used to calculate the estimate.
 
 ## Project Information
-<p align="center"><img alt="Project Information Inputs" src="https://github.com/user-attachments/assets/0cfeee98-a0ae-4082-8aec-ea1d800cd656" /></p>
+<p align="center"><img alt="Project Information Inputs" src="images/project-information-inputs-1fd64ff871.png" /></p>
 
 Use this section to define the production schedule.
 
@@ -43,8 +43,7 @@ The total number of shoot days for the project, season, series, or film.
 The number of production days in each weekly or episode period. Shoot day type counts should add up to this number.
 
 ## Shoot Day Types
-<p align="center"><img alt="Shoot Day Types" src="https://github.com/user-attachments/assets/2103280e-27b3-43fe-8ede-0a88a71cd10a" /></p>
-
+<p align="center"><img alt="Shoot Day Types" src="images/shoot-day-types-b67d8f4bc5.png" /></p>
 
 Shoot day types let you model different production days separately. For example, a reality day may use more cameras than an interview day.
 
@@ -57,8 +56,98 @@ Use **Add Day Type** to add more. Use the remove button to delete a day type. At
 
 If a day type is deleted, camera and audio rows assigned to that day type are also removed.
 
+## Camera & Audio Sources
+<p align="center"><img alt="Camera & Audio Sources" src="images/camera-audio-sources-73391be238.png" /></p>
+
+This section defines what is recorded on each shoot day type.
+
+If you have multiple shoot day types, use the day type tabs above the camera table to switch between them.
+
+### Sorting Rows
+
+<p align="center"><img alt="Sorting Rows" src="images/Sort_Rows.png" /></p>
+
+Camera rows and audio rows can be sorted by fields such as camera/device, label, codec, hours, card, capacity, GB/hr, GB/day, or cards/day.
+
+Choose **Manual** to keep the current row order.
+
+### Add a Camera Row
+
+<p align="center"><img alt="Add Camera Row" src="images/add-camera-row-46d836e525.png" /></p>
+
+1. Click **Add Camera Row**.
+2. Set **Number of Cameras**.
+3. Choose **Manufacturer**.
+4. Choose **Camera**.
+5. Optionally enter a **Camera Label**, such as A, B, C, Drone, or Gimbal.
+6. Choose **Imager Scan Mode** when applicable.
+7. Choose **Codec**.
+8. Choose **Resolution**.
+9. Choose **FPS**.
+10. Enter **Roll Hrs/Day**.
+11. Choose the **Media Card**.
+12. Click **Add**.
+
+The Add button is enabled after the required camera, recording, and card selections are complete.
+
+### Edit a Camera Row
+
+Click an existing camera row to open it. Make changes, then click **Save**.
+
+You can also duplicate or delete rows using the row actions.
+
+### Add an Audio Row
+<p align="center"><img alt="Add Audio Row" src="images/Add-Audio-Row-Expanded.png" /></p>
+
+
+1. Click **Add Audio Row**.
+2. Select the **Audio Recording Format**
+3. Set the number of **Audio Tracks**.
+4. Depending on the **Audio Recording Format** selected, choose values for **Sample Rate**, **Bit Depth**, or **Bitrate**. 
+
+*NOTE: Uncompressed formats will require  **Sample Rate** & **Bit Depth**, while compressed formats will require **Bitrate***
+
+5. Optionally enter an **Audio Bag/Recorder Label**.
+6. Enter **Record Hours/Day**.
+7. Choose an **Audio Card**.
+8. Click **Add**.
+
+### Media Card Reuse
+
+<p align="center"><img alt="Allow Media Card Reuse" src="images/MediaCardReused.png" /></p>
+
+Enable **Allow Media Card Reuse** when production can reuse cards after a hold period.
+
+Set the reuse window in days. When disabled, Media Estimator assumes media cards are held for the full length of production.
+
+## Shoot Phases
+<p align="center"><img alt="Shoot Phases" src="images/Shoot_Phases_Dark.png" /></p>
+
+Use **Shoot Phases** when a production uses different numbers of repeated camera and audio packages over time. This is useful when trucks, units, teams, or rigs are added or removed during a shoot.
+
+Enable **variable shoot phases** to show the package and schedule controls. Existing projects continue to use their normal source rows until phases are enabled.
+
+### Reusable Packages
+
+A source package contains copies of the camera and audio rows currently entered in the project. To create one:
+
+1. Add the camera and audio rows for the package in the **Camera & Audio Sources** table.
+2. In the **Reusable Packages** section, enter a package name.
+3. Choose **Capture Current Sources**.
+
+You can always rename, delete a package, or view the included camera and audio devices. Deleting a package removes it from every phase assignment.
+<p align="center"><img alt="Shoot Phases Resusable Packages" src="images/Shoot_Phases_Reusable_PKGS_Dark.png" /></p>
+
+### Phase Schedule
+
+Choose **Add Phase** to create a named schedule period. Assign the number of active copies of each package in that phase. A quantity of zero means the package is not active during that phase.
+
+For weekly and project-based estimates, phases use **Start** and **End** shoot days. For TV projects calculated per episode, phases use non-overlapping start and end episodes. Media Estimator uses these ranges to calculate the actual production sequence, including card and shuttle reuse across phase boundaries.
+
+<p align="center"><img alt="Shoot Phases Schedule" src="images/Shoot_Phases_Schedule_Dark.png" /></p>
+
 ## Production Media Shuttle
-<p align="center"><img alt="Production Media Shuttle Inputs" src="https://github.com/user-attachments/assets/d87c8d34-80c0-4768-a22c-51c58d342b5c" /></p>
+<p align="center"><img alt="Production Media Shuttle Inputs" src="images/production-media-shuttle-inputs-b6a4a356b3.png" /></p>
 
 This section estimates the shuttle media needed to transport or hold production media.
 
@@ -81,7 +170,7 @@ Changing the shuttle type updates the default transfer speed and multi-day accum
 
 The estimated transfer speed in MB/s. This affects DIT/offload time.
 
-Use a realistic sustained speed, not just the advertised maximum speed.
+Use a realistic sustained speed, not just the advertised maximum speed, for more accurate offload times.
 
 ### Storage Capacity
 
@@ -109,68 +198,8 @@ Enable this when shuttles can return to production and be reused after a set hol
 
 Set the **Reuse Window** to the number of days production should hold a shuttle before it can be reused.
 
-## Camera & Audio Sources
-<p align="center"><img alt="Camera & Audio Sources" src="https://github.com/user-attachments/assets/1a100bdb-bf8a-48ec-8cec-40dd4b2b5d6b" /></p>
-
-This section defines what is recorded on each shoot day type.
-
-If you have multiple shoot day types, use the day type tabs above the camera table to switch between them.
-
-### Sorting Rows
-
-Camera rows and audio rows can be sorted by fields such as camera/device, label, codec, hours, card, capacity, GB/hr, GB/day, or cards/day.
-
-Choose **Manual** to keep the current row order.
-
-### Add a Camera Row
-
-<p align="center"><img width="800" alt="Add Camera Row" src="https://github.com/user-attachments/assets/913995f7-c54d-4646-b0ca-ce73cb0281fa" /></p>
-
-1. Click **Add Camera Row**.
-2. Set **Number of Cameras**.
-3. Choose **Manufacturer**.
-4. Choose **Camera**.
-5. Optionally enter a **Camera Label**, such as A, B, C, Drone, or Gimbal.
-6. Choose **Imager Scan Mode** when applicable.
-7. Choose **Codec**.
-8. Choose **Resolution**.
-9. Choose **FPS**.
-10. Enter **Roll Hrs/Day**.
-11. Choose the **Media Card**.
-12. Click **Add**.
-
-The Add button is enabled after the required camera, recording, and card selections are complete.
-
-### Edit a Camera Row
-
-Click an existing camera row to open it. Make changes, then click **Save**.
-
-You can also duplicate or delete rows using the row actions.
-
-### Add an Audio Row
-<p align="center"><img width="800" alt="Add Audio Row" src="images/Add-Audio-Row-Expanded.png" /></p>
-
-
-1. Click **Add Audio Row**.
-2. Select the **Audio Recording Format**
-3. Set the number of **Audio Tracks**.
-4. Depending on the **Audio Recording Format** selected, choose values for **Sample Rate**, **Bit Depth**, or **Bitrate**. 
-
-*NOTE: Uncompressed formats will require  **Sample Rate** & **Bit Depth**, while compressed formats will require **Bitrate***
-
-5. Optionally enter an **Audio Bag/Recorder Label**.
-6. Enter **Record Hours/Day**.
-7. Choose an **Audio Card**.
-8. Click **Add**.
-
-### Media Card Reuse
-
-Enable **Allow Media Card Reuse** when production can reuse cards after a hold period.
-
-Set the reuse window in days. When disabled, Media Estimator assumes media cards are held for the full length of production.
-
 ## Analysis Options
-<p align="center"><img alt="Proxy & LTO Estimate Settings" src="https://github.com/user-attachments/assets/ec661dea-ad8a-4925-8716-32661f10ed63" /></p>
+<p align="center"><img alt="Proxy & LTO Estimate Settings" src="images/proxy-lto-estimate-settings-5cb2660b0c.png" /></p>
 
 
 ### Offline Proxy Codec

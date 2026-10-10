@@ -1,16 +1,34 @@
-<p align="center"><img alt="Media Summary Page" src="https://github.com/user-attachments/assets/43edb3db-c0d1-491e-a69c-4d8b54a4913f" /></p>
+<p align="center"><img alt="Media Summary Page" src="images/media-summary-page-edc534d933.png" /></p>
 
 The **Media Summary** tab converts your inputs into planning estimates.
 
 If no camera data has been entered, some sections show "No camera data entered."
 
 ## Summary Header
-<p align="center"><img alt="Media Summary Header" src="https://github.com/user-attachments/assets/709bb5a4-8861-4eca-9b14-dd694660de5b" /> </p>
+<p align="center"><img alt="Media Summary Header" src="images/media-summary-header-9fdfd919bb.png" /> </p>
 
 The header shows project name, Network/Studio, Line Producer or Production Manager, shoot days, days per week or episode, and episode count when applicable.
 
-## Daily Totals by Day Type
-<p align="center"><img alt="Day Totals by Day Type" src="https://github.com/user-attachments/assets/17362222-11ab-4b7d-9820-28f4f5f721c6" /></p>
+When variable shoot phases are enabled, the summary also identifies the phase schedule being estimated.
+
+## Series Overview for Multiple Phase Projects
+
+<p align="center"><img alt="Media Summary - Shoot Phases Totals" src="images/Media_Summary_Shoot_Phase_PJTotal_Light.png" /></p>
+
+When a project uses shoot phases, the Media Summary shows totals for the complete phase schedule at the top of the summary. The **Series Media-Card Pool by Type** reports the required card pool across the full production. When card reuse is enabled, it represents the peak pool after applying the selected reuse window rather than adding every card from every phase.
+
+Storage and LTO estimates remain project-wide totals.
+
+## Shoot Phase Totals
+
+<p align="center"><img alt="Media Summary - Shoot Phases" src="images/Media_Summary_Shoot_Phase_Light.png" /></p>
+
+Below the series overview, Media Estimator replaces the standard fixed-schedule card layout with **Shoot Phase Totals**. Each phase shows its name, day range or episode range, and the estimates for the packages active during that period.
+
+Use these cards to compare changing raw media, copy storage, proxy storage, cards, shuttles, offload time, camera hours, and audio hours as package quantities change.
+
+## Daily Totals by Day Type (Single Phase Projects)
+<p align="center"><img alt="Day Totals by Day Type" src="images/day-totals-by-day-type-86a121e68f.png" /></p>
 
 This section breaks down each shoot day type.
 
@@ -23,10 +41,10 @@ For each day type, Media Estimator shows:
 
 Use this section to understand which kind of shoot day creates the most media.
 
-## Period Totals
+## Period Totals (Single Phase Projects)
 <p align="center">
-<img alt="Weekly Totals" src="https://github.com/user-attachments/assets/dfc19585-02ce-49cf-bd5b-7ada509de618" />
-<img alt="Episode Totals" src="https://github.com/user-attachments/assets/14b3db21-09e8-4724-873c-fdcc3cffae8b" />
+<img alt="Weekly Totals" src="images/weekly-totals-0dda08d9c4.png" />
+<img alt="Episode Totals" src="images/episode-totals-c0a54122ba.png" />
 </p>
 
 The period total is either weekly or per episode, depending on the project setup.
@@ -41,17 +59,17 @@ It shows:
 
 When more than one DIT is set for a project, _Elapsed Offload Hours_ will show the number of DITs used to estimate offload times for the given period. 
 <p align="center">
-<img  alt="Weekly Totals" src="https://github.com/user-attachments/assets/6d02ada2-4aae-43a0-a5b0-f33d49af51b8" />
+<img  alt="Weekly Totals" src="images/weekly-totals-4461764c54.png" />
 </p>
 
 When shuttle accumulation or reuse is enabled, the shuttle estimate reflects those settings.
-<p align="center"><img alt="Inputs, Multi-day and Allow Shuttle Enabled" src="https://github.com/user-attachments/assets/b33d0aa6-7b44-4b3d-b4f9-c219bac4ea2c" /> </p>
+<p align="center"><img alt="Inputs, Multi-day and Allow Shuttle Enabled" src="images/inputs-multi-day-and-allow-shuttle-enabled-48514e678f.png" /> </p>
 
 
 ## Project or Season/Series Totals
 <p align="center">
-<img alt="Project Totals" src="https://github.com/user-attachments/assets/ccdefe80-6ff6-4a5d-86a6-e154b66d58a5" />
-<img alt="Season/Series Totals" src="https://github.com/user-attachments/assets/5c0415fe-7006-43ef-8ac2-562a9d4dc0a3" />
+<img alt="Project Totals" src="images/project-totals-2308ab5a07.png" />
+<img alt="Season/Series Totals" src="images/season-series-totals-04797dc33b.png" />
 </p>
 
 This section shows totals across all shoot days:
@@ -62,18 +80,20 @@ This section shows totals across all shoot days:
 
 The label changes based on your project type and calculation basis. It may read Project Total, Season Totals, or Series Totals.
 
+For phase-enabled projects, these totals are the sum of the actual phase schedule rather than one fixed weekly or episode pattern repeated across the production.
+
 ## Server Storage Estimates
-<p align="center"><img alt="Server Storage Estimates" src="https://github.com/user-attachments/assets/90c557e8-3f30-4904-bc82-35d25930c59e" /></p>
+<p align="center"><img alt="Server Storage Estimates" src="images/server-storage-estimates-84e4a9a882.png" /></p>
 
 This section summarizes storage planning:
 
-- **NAS raw media** - raw media storage for a single copy.
-- **Avid NEXIS proxy** - proxy storage based on the selected proxy codec, with headroom.
+- **NAS Raw Media** - raw media storage for a single copy.
+- **Avid NEXIS Proxy** - proxy storage based on the selected proxy codec, with headroom.
 
 Use this section when planning online/raw storage and editorial proxy storage.
 
 ## Media Cards Needed by Type
-<p align="center"><img alt="Media Card Needs" src="https://github.com/user-attachments/assets/6890f098-9b3a-471d-a8aa-5058ff8d88e6" /></p>
+<p align="center"><img alt="Media Card Needs" src="images/media-card-needs-6c72ffcbc6.png" /></p>
 
 This table groups required cards by card type and capacity.
 
@@ -90,10 +110,9 @@ If **Allow Media Card Reuse** is enabled, the section title indicates the reuse 
 The table also includes shuttle counts for the configured shuttle type.
 
 ## DIT Processing Time
-<p align="center"><img alt="Estimated DIT Processing Time" src="https://github.com/user-attachments/assets/55956ed2-f935-40ce-9be4-1d0a33617c83" />
-<img alt="Estimated DIT Processing Time" src="https://github.com/user-attachments/assets/f9ee6a05-ef67-48a2-9022-8596e326f329" />
+<p align="center"><img alt="Estimated DIT Processing Time" src="images/estimated-dit-processing-time-420bd50a01.png" />
+<img alt="Estimated DIT Processing Time" src="images/estimated-dit-processing-time-bfec2a7725.png" />
 </p>
-
 This section estimates offload hours.
 
 Offload time is affected by:
@@ -110,7 +129,7 @@ Offload time is affected by:
 _Use the result as a planning estimate for DIT labor and turnaround, not as a guaranteed transfer duration. Factors such as shuttle or media reader cables, hub speed, drive speeds, RAID performance, network performance, media verification software, file counts, number of copies, computer battery power and temperature, and other factors may affect real world transfer times. Use a conservative transfer speed when planning crew time._
 
 ## Camera Totals
-<p align="center"><img alt="Camera Media Totals" src="https://github.com/user-attachments/assets/6d81c7cb-ed3d-42f4-84eb-155fc83d8066" /></p>
+<p align="center"><img alt="Camera Media Totals" src="images/camera-media-totals-b5d3cfeea3.png" /></p>
 
 Shows total camera recording hours:
 
@@ -119,7 +138,7 @@ Shows total camera recording hours:
 - Total for the project, season, or series
 
 ## Audio Totals
-<p align="center"><img alt="Audio Media Totals" src="https://github.com/user-attachments/assets/67ae80e1-3dcc-4be4-bad2-c0d054669463" /></p>
+<p align="center"><img alt="Audio Media Totals" src="images/audio-media-totals-9b4fd2ca00.png" /></p>
 
 Shows total audio recording hours:
 
@@ -128,7 +147,7 @@ Shows total audio recording hours:
 - Total for the project, season, or series
 
 ## LTO Tape Archive Estimates
-<p align="center"><img alt="Estimated LTO Needs" src="https://github.com/user-attachments/assets/8b0bcd30-6735-46f0-b4f2-ebfe1d926118" /></p>
+<p align="center"><img alt="Estimated LTO Needs" src="images/estimated-lto-needs-7b26e31be2.png" /></p>
 
 This section estimates archive tapes using the selected LTO generation.
 

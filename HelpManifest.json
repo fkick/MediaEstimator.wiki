@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Home",
+    "file": "Home.md"
+  },
+  {
+    "title": "Quick Start",
+    "file": "Quick-Start.md"
+  },
+  {
+    "title": "Projects",
+    "file": "Projects.md"
+  },
+  {
+    "title": "Entering Project Inputs",
+    "file": "Entering-Project-Inputs.md"
+  },
+  {
+    "title": "Using Shoot Phases and Source Packages",
+    "file": "Using-Shoot-Phases-and-Source-Packages.md"
+  },
+  {
+    "title": "Reading the Media Summary",
+    "file": "Reading-the-Media-Summary.md"
+  },
+  {
+    "title": "Using the Spec Summary",
+    "file": "Using-the-Spec-Summary.md"
+  },
+  {
+    "title": "Importing and Exporting Projects",
+    "file": "Importing-and-Exporting-Projects.md"
+  },
+  {
+    "title": "Printing and PDF Export",
+    "file": "Printing-and-PDF-Export.md"
+  },
+  {
+    "title": "Appearance Control",
+    "file": "Appearance-Control.md"
+  },
+  {
+    "title": "Using Media Estimator on iPad",
+    "file": "Using-Media-Estimator-on-iPad.md"
+  },
+  {
+    "title": "iCloud Project Sync",
+    "file": "iCloud-Project-Sync.md"
+  },
+  {
+    "title": "Subscriptions",
+    "file": "Subscriptions.md"
+  },
+  {
+    "title": "Troubleshooting",
+    "file": "Troubleshooting.md"
+  }
+]

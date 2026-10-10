@@ -13,7 +13,7 @@ Free access allows up to two total camera/audio rows in a project.
 Subscribe to Pro to add unlimited rows.
 
 ## The Day Type Warning Will Not Go Away
-<p align="center"><img alt="Shoot Day Warning" src="https://github.com/user-attachments/assets/dc7bc792-6df1-4e99-abcd-4b0c10e55489" /></p>
+<p align="center"><img width="600" alt="Shoot Day Warning" src="images/shoot-day-warning-f8769b1183.png" /></p>
 
 The shoot day type counts must add up to the **Days per Week** or **Days per Episode** value in Project Information.
 
@@ -57,6 +57,8 @@ Check these inputs:
 - Shuttle multi-day accumulation
 - Media card reuse
 - Shuttle reuse
+- Active package quantities in each shoot phase
+- Shoot-day or episode ranges assigned to each phase
 
 Dual and triple copy workflows intentionally increase media and shuttle estimates.
 
@@ -97,19 +99,34 @@ Open **Manage** or **Subscribe**, then choose **Restore Purchases** or **Refresh
 
 Confirm you are signed into the same Apple account used for the subscription.
 
+## My Projects Are Not Syncing
+
+iCloud Project Sync requires Pro access, an iCloud sign-in, and a network connection. Confirm that each device is signed in to the same Apple Account, then choose **Sync Projects**.
+
+If a sync failure continues, restart Media Estimator, open **Manage** to refresh subscription status, and try Sync Projects again.
+
+## A Conflict Copy Appeared
+
+A conflict copy means the same project changed on more than one device before the changes could be synced. Media Estimator keeps the local edit as a separate copy so it is not lost.
+
+Open both versions, keep the changes you need, then delete the extra copy when you are finished.
+
+## I Cannot Add Another Episode Phase
+
+For a TV project calculated **Per Episode**, each episode can belong to only one shoot phase. Change an existing phase range or use an unassigned episode before adding another phase.
+
 ## I Deleted a Project by Mistake
 
 Deleted projects move to Recently Deleted first.
 
-<p align="center"><img alt="Recently Deleted Projects" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
+<p align="center"><img alt="Recently Deleted Projects" src="images/sidebar-with-recently-deleted-ae63259c02.png" /></p>
 
 To restore one:
 
-1. Click **Show Recently Deleted** at the bottom of the sidebar.
-2. Move the pointer over the deleted project.
-3. Click the restore button.
+1. Click or tap **Show Recently Deleted** at the bottom of the sidebar.
+2. On macOS, move the pointer over the deleted project and click the restore button. On iPad, tap and hold the project and choose **Restore**.
 
-You can also Control-click or right-click the deleted project and choose **Restore**.
+On macOS, you can also Control-click or right-click the deleted project and choose **Restore**.
 
 Recently deleted projects are automatically removed after 30 days. Projects that have been permanently deleted cannot be restored from inside Media Estimator.
 
@@ -117,7 +134,7 @@ Recently deleted projects are automatically removed after 30 days. Projects that
 
 Recently Deleted is hidden by default.
 
-<p align="center"><img alt="Recently Deleted Button" src="https://github.com/user-attachments/assets/cde4db58-1640-4a3d-b95c-b3c61ece155f" /></p>
+<p align="center"><img alt="Recently Deleted Button" src="images/show-recently-deleted-ee6dffb86d.png" /></p>
 
 The **Show Recently Deleted** button appears at the bottom of the sidebar when deleted projects exist.
 

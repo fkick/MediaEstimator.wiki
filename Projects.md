@@ -1,7 +1,7 @@
 Projects keep estimates separate for different productions, seasons, episodes, pilots, or planning scenarios.
 
 ## Project Sidebar
-<p align="center"><img alt="Project Sidebar" src="https://github.com/user-attachments/assets/455b12f8-b5c9-4f85-b5ca-35cddb3e2d6d" /></p>
+<p align="center"><img alt="Project Sidebar" src="images/project-sidebar-1ebd3d39bd.png" /></p>
 
 The left sidebar lists active projects in the **Projects** section. Each row shows:
 
@@ -14,12 +14,12 @@ Deleted projects can appear in a separate **Recently Deleted** section when that
 
 ## Create a New Project
 
-1. Click **New Project** in the toolbar, or click **Create New Project** on the welcome screen.
-<p align="center"><img alt="Welcome Screen" src="https://github.com/user-attachments/assets/a3afb77a-4ef0-4c97-a38b-162d1028ba67" /></p>
+1. Click or tap **New Project** in the toolbar, or **Create New Project** on the welcome screen.
+<p align="center"><img alt="Welcome Screen" src="images/welcome-screen-43ef52affe.png" /></p>
 2. Enter the project information.
-<p align="center"><img alt="New Project Information" src="https://github.com/user-attachments/assets/34fd43b4-5df2-4f87-835c-51af46e283a6" /></p>
+<p align="center"><img alt="New Project Information" src="images/new-project-information-a8f4643153.png" /></p>
 
-3. Click **Create Project**.
+3. Click or tap **Create Project**.
 
 The project name is required. Network/studio and Line Producer/Production Manager are optional.
 
@@ -27,26 +27,26 @@ The project name is required. Network/studio and Line Producer/Production Manage
 
 To create a planning variation:
 
-1. Control-click or right-click a project in the sidebar.
-<p align="center"><img alt="Project Sidebar Right Click Options" src="https://github.com/user-attachments/assets/e1b2bb7e-fb14-4e6c-9ef4-e0794da9d3f9" /></p>
+1. On macOS, Control-click or right-click a project in the sidebar. On iPad, tap and hold the project.
+<p align="center"><img alt="Project Sidebar Right Click Options" src="images/project-sidebar-right-click-options-5e04c195bf.png" /></p>
 
 2. Choose **Duplicate**.
 
 The duplicated project keeps the same estimate settings and adds "(Copy)" to the project name.
 
-Use duplicates to compare different camera packages, shuttle workflows, copy counts, or archive choices.
+Use duplicates to compare different camera packages, shoot-phase schedules, shuttle workflows, copy counts, or archive choices.
 
 ## Delete a Project
 
 <p align="center">
-<img alt="Project Sidebar Right Click Options" src="https://github.com/user-attachments/assets/af43f551-b9b8-436c-b1f5-0c0f5b374e62" /></p>
+<img alt="Project Sidebar Right Click Options" src="images/project-sidebar-right-click-options-382b1a2e6e.png" /></p>
 
 Deleting a project moves it to **Recently Deleted**. It is not permanently removed right away.
 
 You can delete a project in either of these ways:
 
-- Select an active project, then click the **Delete Project** toolbar button.
-- Control-click or right-click an active project in the sidebar, then choose **Delete**.
+- Select an active project, then click or tap the **Delete Project** toolbar button.
+- On macOS, Control-click or right-click an active project in the sidebar. On iPad, tap and hold it. Then choose **Delete**.
 
 Confirm the delete alert to move the project to Recently Deleted.
 
@@ -56,22 +56,21 @@ Deleted projects do not open in the detail view and do not count against the fre
 
 Recently Deleted is hidden by default.
 
-<p align="center"><img alt="Show Recently Deleted" src="https://github.com/user-attachments/assets/cde4db58-1640-4a3d-b95c-b3c61ece155f" /></p>
+<p align="center"><img alt="Show Recently Deleted" src="images/show-recently-deleted-ee6dffb86d.png" /></p>
 
-When deleted projects exist, a **Show Recently Deleted** button appears at the bottom of the sidebar. Click it to show deleted projects.
+When deleted projects exist, a **Show Recently Deleted** button appears at the bottom of the sidebar. Click or tap it to show deleted projects.
 
-Click **Hide Recently Deleted** to hide the section again.
+Click or tap **Hide Recently Deleted** to hide the section again.
 
 Media Estimator remembers this sidebar preference. If the last deleted project is restored or permanently deleted, Recently Deleted hides automatically.
 
 ## Restore a Deleted Project
-<p align="center"><img alt="Sidebar with Recently Deleted" src="https://github.com/user-attachments/assets/3f815eb9-c9cf-4cc1-a803-0be1f1c68f5c" /></p>
+<p align="center"><img alt="Sidebar with Recently Deleted" src="images/sidebar-with-recently-deleted-ae63259c02.png" /></p>
 
-1. Click **Show Recently Deleted** at the bottom of the sidebar.
-2. Move the pointer over the deleted project.
-3. Click the restore button.
+1. Click or tap **Show Recently Deleted** at the bottom of the sidebar.
+2. On macOS, move the pointer over the deleted project and click the restore button. On iPad, tap and hold the project and choose **Restore**.
 
-You can also Control-click or right-click the deleted project and choose **Restore**.
+On macOS, you can also Control-click or right-click the deleted project and choose **Restore**.
 
 Restoring a project clears its deleted status and moves it back to the main Projects section.
 
@@ -79,12 +78,11 @@ Restoring a project clears its deleted status and moves it back to the main Proj
 
 Use permanent deletion only when you are sure you no longer need the project.
 
-1. Click **Show Recently Deleted** at the bottom of the sidebar.
-2. Move the pointer over the deleted project.
-3. Click the trash button.
-4. Confirm **Delete Permanently**.
+1. Click or tap **Show Recently Deleted** at the bottom of the sidebar.
+2. On macOS, move the pointer over the deleted project and click the trash button. On iPad, tap and hold the project and choose **Delete Permanently**.
+3. Confirm **Delete Permanently**.
 
-You can also Control-click or right-click the deleted project and choose **Delete Permanently**.
+On macOS, you can also Control-click or right-click the deleted project and choose **Delete Permanently**.
 
 Permanently deleted projects cannot be restored from Recently Deleted.
 
@@ -99,3 +97,11 @@ After 30 days, Media Estimator automatically removes recently deleted projects p
 Media Estimator saves project changes automatically. There is no manual Save command for project data.
 
 If you switch projects, the selected project opens to the **Inputs** tab.
+
+## iCloud Project Sync
+
+Media Estimator Pro can sync projects through iCloud. Choose **Sync Projects** <img width=50 alt="Shoot Phases" src="images/Manual_Icloud_Sync.png" /> when you want to request a sync immediately. Sync also runs automatically while the app is active.
+
+If the same project is changed on multiple devices, Media Estimator preserves a local conflicting edit as a conflict copy instead of silently discarding it. Review the conflict copy before deleting it.
+
+See [iCloud Project Sync](iCloud-Project-Sync) for requirements and troubleshooting.
