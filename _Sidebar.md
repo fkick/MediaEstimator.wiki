@@ -13,4 +13,5 @@
 - [Using Media Estimator on iPad](Using-Media-Estimator-on-iPad)
 - [iCloud Project Sync](iCloud-Project-Sync)
 - [Subscriptions](Subscriptions)
+- [Supported Cameras](Supported-Cameras)
 - [Troubleshooting](Troubleshooting)
